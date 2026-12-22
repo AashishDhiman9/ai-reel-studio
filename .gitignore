@@ -1,0 +1,15 @@
+backend/.env
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+frontend/node_modules/
+frontend/dist/
+frontend/public/generated/
+generated_videos/projects/
+generated_videos/*.mp4
+assets/audio/
+assets/music/
+assets/sfx/
+assets/voices/*.onnx
+assets/voices/*.onnx.json
+.pytest_cache/
